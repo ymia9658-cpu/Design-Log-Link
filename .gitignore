@@ -5,6 +5,8 @@ __pycache__/
 .pycache/
 cache_images/
 generated_galleries/
+用户作图记录画廊_交付包/
+用户作图记录画廊_交付包.zip
 *.pyc
 *.pyo
 *.DS_Store
