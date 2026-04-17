@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pycache/
+cache_images/
+generated_galleries/
+*.pyc
+*.pyo
+*.DS_Store

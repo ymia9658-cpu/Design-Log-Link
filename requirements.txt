@@ -1,0 +1,9 @@
+# 从环境读取隐私配置
+python-dotenv==1.0.0
+# Web 服务
+Flask==3.0.3
+flask-cors==4.0.1
+# 用于请求接口数据
+requests==2.31.0
+# 用于渲染页面模板
+Jinja2==3.1.2
