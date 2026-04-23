@@ -61,8 +61,8 @@ cp .env.example .env
 然后填写你自己的鉴权信息：
 
 ```env
-GAODING_AUTH=your_gaoding_auth_token
-GAODING_COOKIE=your_gaoding_cookie
+AUTH=your_auth_token
+COOKIE=your_cookie
 ```
 
 ### 2. 如何获取
@@ -71,12 +71,12 @@ GAODING_COOKIE=your_gaoding_cookie
 
 通常可从浏览器开发者工具中获取：
 
-- `GAODING_AUTH`：接口请求头里的 `Authorization`
-- `GAODING_COOKIE`：当前登录态对应的 `Cookie`
+- `AUTH`：接口请求头里的 `Authorization`
+- `COOKIE`：当前登录态对应的 `Cookie`
 
 建议方式：
 
-1. 先在浏览器里登录稿定相关后台
+1. 先在浏览器里登录相关后台
 2. 打开开发者工具
 3. 刷新页面或触发一次相关接口请求
 4. 从请求头中复制 `Authorization` 和 `Cookie`
@@ -159,7 +159,7 @@ http://127.0.0.1:5001/
 优先检查：
 
 - `.env` 是否存在且已填写
-- `GAODING_AUTH` / `GAODING_COOKIE` 是否过期
+- `AUTH` / `COOKIE` 是否过期
 - 当前内容 ID 是否确实有作图记录
 - 时间范围是否过窄
 - 渠道和下载状态筛选是否过严
